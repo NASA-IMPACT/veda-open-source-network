@@ -2,6 +2,7 @@
 
 The code behind <https://nasa-impact.github.io/veda-open-source-network>.
 
+![A splash of the page](./img/site-image.jpg)
 
 This visual is derived from the excellent <https://github.com/nbremer/ORCA/tree/main/top-contributor-network> and <https://github.com/developmentseed/contributor-network>.
 
